@@ -1,11 +1,11 @@
 Welcome to the DCC_ctrl_with_PIO wiki!
 
-#Introduction
+# Introduction
 I bought an Arduino Nano RP2040 Connect for this project because:
 - I wanted to get familiar with the RP2040 and its components
 - I like the PIO to generate DCC formatted bits and not loose CPU time on bit-banging. 
 (Although bit-banging worked fine on a SAMD51, I find dedicated hardware more sophisticated.)
-- it has wifi onboard
+- It has wifi, mic and 3-axis onboard
 
 ## Getting the PIO to work with the Arduino env
 Using the pico SDK enabled me to use the PIO, but it lacks the Arduino libraries for the Arduino peripherals, like the wifiNina.
